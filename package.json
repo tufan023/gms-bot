@@ -1,0 +1,13 @@
+{
+  "name": "messenger-support-order-bot",
+  "version": "1.0.0",
+  "description": "Facebook Messenger customer support + order taking automation bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2"
+  }
+}
